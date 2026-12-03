@@ -4,8 +4,8 @@
 
 SimpleJack 21 is a free blackjack card game for iOS and Android developed by First Point (First Point Yazılım Limited Şirketi, Ankara, Turkey). It plays standard blackjack with a minimal, fast interface and adds progression on top: levels that unlock new tables and side bets, collectible card backs, and daily rewards. All chips are virtual and earned through play.
 
-[![Download on the App Store](https://img.shields.io/badge/App%20Store-iOS-000000?logo=apple&logoColor=white)](https://apps.apple.com/app/simplejack-21-blackjack-game/id6758989812)
-[![Get it on Google Play](https://img.shields.io/badge/Google%20Play-Android-3DDC84?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=app.simplejack.blackjack.card.game)
+[![Download on the App Store](https://img.shields.io/badge/App%20Store-iOS-000000?logo=apple&logoColor=white)](https://apps.apple.com/app/simplejack-21-blackjack-game/id6758989812?pt=127606142&ct=github-simplejack-21-readme&mt=8)
+[![Get it on Google Play](https://img.shields.io/badge/Google%20Play-Android-3DDC84?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=app.simplejack.blackjack.card.game&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme%26utm_campaign%3Dsimplejack-21)
 
 > This repository holds the public product documentation for SimpleJack 21.
 
@@ -17,7 +17,7 @@ SimpleJack 21 is a free blackjack card game for iOS and Android developed by Fir
 | Platforms | iOS, Android |
 | Price | Free to play |
 | Category | Games (Card) |
-| Website | https://firstpoint.com.tr/apps/sj |
+| Website | [https://firstpoint.com.tr/apps/sj](https://firstpoint.com.tr/apps/sj?utm_source=github&utm_medium=readme&utm_campaign=simplejack-21) |
 | Privacy policy | https://firstpoint.com.tr/sj/ios/privacy-policy.html |
 | Terms | https://firstpoint.com.tr/sj/ios/terms-and-conditions.html |
 | Accessibility | https://firstpoint.com.tr/apps/sj/accessibility |
@@ -53,7 +53,7 @@ Yes. Because the rules and odds follow standard blackjack, the game is a risk fr
 **Are there daily rewards?**
 Yes. Daily bonuses and quests award virtual chips and card backs, and consecutive days add streak bonuses.
 
-More questions are answered at https://firstpoint.com.tr/apps/sj.
+More questions are answered at [https://firstpoint.com.tr/apps/sj](https://firstpoint.com.tr/apps/sj?utm_source=github&utm_medium=readme&utm_campaign=simplejack-21).
 
 ## Screenshots
 
@@ -70,10 +70,10 @@ More questions are answered at https://firstpoint.com.tr/apps/sj.
 
 ## Official links
 
-- Website: https://firstpoint.com.tr/apps/sj
-- Company: https://firstpoint.com.tr and https://github.com/First-Point
-- App Store: https://apps.apple.com/app/simplejack-21-blackjack-game/id6758989812
-- Google Play: https://play.google.com/store/apps/details?id=app.simplejack.blackjack.card.game
+- Website: [https://firstpoint.com.tr/apps/sj](https://firstpoint.com.tr/apps/sj?utm_source=github&utm_medium=readme&utm_campaign=simplejack-21)
+- Company: [https://firstpoint.com.tr](https://firstpoint.com.tr?utm_source=github&utm_medium=readme&utm_campaign=simplejack-21) and https://github.com/First-Point
+- App Store: [https://apps.apple.com/app/simplejack-21-blackjack-game/id6758989812](https://apps.apple.com/app/simplejack-21-blackjack-game/id6758989812?pt=127606142&ct=github-simplejack-21-readme&mt=8)
+- Google Play: [https://play.google.com/store/apps/details?id=app.simplejack.blackjack.card.game](https://play.google.com/store/apps/details?id=app.simplejack.blackjack.card.game&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme%26utm_campaign%3Dsimplejack-21)
 - Machine-readable facts: [app.json](app.json)
 
 ## License
